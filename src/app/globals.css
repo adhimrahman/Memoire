@@ -1,26 +1,49 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+	--background: #ffffff;
+ 	 --foreground: #171717;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--font-sans: var(--font-geist-sans);
+	--font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+	:root {
+		--background: #0a0a0a;
+		--foreground: #ededed;
+	}
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+	background: var(--background);
+	color: var(--foreground);
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FullCalendar basic tidy */
+.fc .fc-toolbar-title {
+	font-size: 1rem;
+	font-weight: 600;
+}
+.fc .fc-button {
+  	border-radius: 0.75rem;
+}
+.fc .fc-button-primary {
+	background: #000;
+	border-color: #000;
+}
+.fc .fc-button-primary:hover {
+	background: #111;
+	border-color: #111;
+}
+.fc .fc-daygrid-day-number {
+  	font-size: 0.85rem;
+}
+.fc-col-header-cell .fc-day .fc-day-sun {
+	color: black;
 }
